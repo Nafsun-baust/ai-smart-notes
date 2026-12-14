@@ -1,6 +1,8 @@
 # AI Smart Notes
 
-A clean, full-stack AI-powered notes application built with **React, TypeScript, Vite, Tailwind CSS, Supabase (PostgreSQL, Auth, Row-Level Security, Edge Functions), and the Gemini Interactions API (`@google/genai`)**, ready for deployment on **Vercel**.
+**Live Demo:** https://ai-smart-notes-ten.vercel.app
+
+A clean, full-stack AI-powered notes application built with **React, TypeScript, Vite, Tailwind CSS, Supabase (PostgreSQL, Auth, Row-Level Security, Edge Functions), and the Gemini Interactions API (`@google/genai`)**, deployed on **Vercel**.
 
 ## Features
 

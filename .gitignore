@@ -17,5 +17,9 @@ dist-ssr/
 .DS_Store
 Thumbs.db
 
-# Supabase local temp files
+# Supabase & Vercel local files
 supabase/.temp/
+.vercel/
+
+.vercel
+.env*
